@@ -19,3 +19,15 @@ coverage.*
 *.swp
 *~
 .DS_Store
+
+# Debian packaging build output
+/debian/files
+/debian/lazyntfy/
+/debian/*.substvars
+/debian/.debhelper/
+
+# Arch Linux packaging build output
+/packaging/archlinux/src/
+/packaging/archlinux/pkg/
+/packaging/archlinux/*.pkg.tar.*
+/packaging/archlinux/*.tar.gz
