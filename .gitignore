@@ -1,0 +1,21 @@
+# Binaries and build output
+/lazyntfy
+/dist/
+*.exe
+
+# Go test and coverage artifacts
+*.test
+*.out
+coverage.*
+
+# Local SQLite history (only when run with a repository-local path)
+*.db
+*.db-wal
+*.db-shm
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
