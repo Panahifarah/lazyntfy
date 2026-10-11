@@ -1,0 +1,23 @@
+Source: lazyntfy
+Section: utils
+Priority: optional
+Maintainer: Amir Husayn Panahifar <ahp@panahifar.ir>
+Build-Depends: golang-go (>= 2:1.26)
+Standards-Version: 4.7.0
+Homepage: https://src.panahifar.ir/ahp/lazyntfy
+Vcs-Git: https://src.panahifar.ir/ahp/lazyntfy.git
+Vcs-Browser: https://src.panahifar.ir/ahp/lazyntfy
+Rules-Requires-Root: no
+
+Package: lazyntfy
+Architecture: any
+Depends: ca-certificates
+Description: lazygit-style terminal client for ntfy
+ lazyntfy is a terminal user interface for the ntfy pub-sub notification
+ service, laid out like lazygit: topics in the left pane, messages in the
+ middle pane, and the selected message in the right pane.
+ .
+ It speaks the ntfy HTTP API directly, subscribes to several topics over a
+ single stream, reconnects automatically, summarizes Grafana and Alertmanager
+ webhook bodies, and remembers topics and messages between runs in a small
+ SQLite database.
