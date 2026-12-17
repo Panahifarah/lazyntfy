@@ -4,9 +4,9 @@ Priority: optional
 Maintainer: Amir Husayn Panahifar <ahp@panahifar.ir>
 Build-Depends: golang-go (>= 2:1.26)
 Standards-Version: 4.7.0
-Homepage: https://src.panahifar.ir/ahp/lazyntfy
-Vcs-Git: https://src.panahifar.ir/ahp/lazyntfy.git
-Vcs-Browser: https://src.panahifar.ir/ahp/lazyntfy
+Homepage: https://github.com/Panahifarah/lazyntfy
+Vcs-Git: https://github.com/Panahifarah/lazyntfy.git
+Vcs-Browser: https://github.com/Panahifarah/lazyntfy
 Rules-Requires-Root: no
 
 Package: lazyntfy

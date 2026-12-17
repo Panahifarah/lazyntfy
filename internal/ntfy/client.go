@@ -13,7 +13,7 @@ import (
 	"lazyntfy/internal/config"
 )
 
-const userAgent = "lazyntfy/0.1.0"
+const userAgent = "lazyntfy/0.1.1"
 
 // Client talks to an ntfy server over HTTP.
 type Client struct {

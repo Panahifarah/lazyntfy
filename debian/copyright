@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: lazyntfy
-Source: https://src.panahifar.ir/ahp/lazyntfy
+Source: https://github.com/Panahifarah/lazyntfy
 
 Files: *
 Copyright: 2026 Amir Husayn Panahifar <ahp@panahifar.ir>

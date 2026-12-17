@@ -69,7 +69,7 @@ A `PKGBUILD` lives in [`packaging/archlinux`](packaging/archlinux). Build and
 install the package with `makepkg`:
 
 ```sh
-git clone https://src.panahifar.ir/ahp/lazyntfy.git
+git clone https://github.com/Panahifarah/lazyntfy.git
 cd lazyntfy/packaging/archlinux
 makepkg -si
 ```
@@ -83,7 +83,7 @@ A debhelper-free source package lives in [`debian`](debian). Build a `.deb` and
 install it system-wide:
 
 ```sh
-git clone https://src.panahifar.ir/ahp/lazyntfy.git
+git clone https://github.com/Panahifarah/lazyntfy.git
 cd lazyntfy
 make deb                       # writes dist/lazyntfy_<version>_<arch>.deb
 sudo apt install ./dist/lazyntfy_*.deb
@@ -97,7 +97,7 @@ installed as a distribution package.
 ### From source
 
 ```sh
-git clone https://src.panahifar.ir/ahp/lazyntfy.git
+git clone https://github.com/Panahifarah/lazyntfy.git
 cd lazyntfy
 make install                   # into ~/.local, no root needed
 ```
